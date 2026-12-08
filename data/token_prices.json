@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T10:52:52Z",
-  "source_sha256": "fa45feda7d4c18e77581dac06b95e0e0b1e0fa5cbe0b044f0bbb85114a043792",
+  "generated_at": "2026-12-08T12:42:52Z",
+  "source_sha256": "c19ed638cc2a62542d20585fe72934c60d157c686c8363581238102579a4c1f5",
   "models": {
     "1024-x-1024/50-steps/bedrock/amazon.nova-canvas-v1:0": {
       "successor_model": "amazon.titan-image-generator-v1",
@@ -49457,6 +49457,30 @@
     "databricks/kimi-latest": {
       "alias_of": "databricks/databricks-kimi-k3"
     },
+    "databricks/system.ai.amazon-ergo-1-0": {
+      "cache_creation_input_token_cost": 0.0,
+      "cache_read_input_token_cost": 0.0,
+      "input_cost_per_token": 0.0,
+      "litellm_provider": "databricks",
+      "max_input_tokens": 868928,
+      "max_output_tokens": 131072,
+      "metadata": {
+        "notes": "Amazon Ergo 1.0 on Databricks is available only through Unity Gateway with the model service name system.ai.amazon-ergo-1-0, served through Amazon Bedrock. Databricks says input and output model tokens are free during the launch and names no end date or regular rate, so this row is priced at zero until Databricks publishes one. Use the input token rate for cache reads and writes because the model docs do not list separate cache rates. Other Unity Gateway fees can apply. Token limits are those of global.amazon.ergo-1.0 because Databricks states none."
+      },
+      "mode": "chat",
+      "output_cost_per_token": 0.0,
+      "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "supported_modalities": [
+        "text"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_function_calling": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": false
+    },
     "databricks/system.ai.claude-fable-5-2": {
       "cache_creation_input_token_cost": 9.99999e-06,
       "cache_creation_input_token_cost_above_1hr": 1.599997e-05,
@@ -56312,6 +56336,49 @@
       "output_cost_per_second_1080p": 0.18,
       "output_cost_per_second_720p": 0.14,
       "source": "https://fal.ai/models/alibaba/happy-horse/v1.1/text-to-video",
+      "supported_endpoints": [
+        "/v1/videos"
+      ],
+      "supported_modalities": [
+        "text"
+      ],
+      "supported_output_modalities": [
+        "video"
+      ]
+    },
+    "fal_ai/alibaba/happy-wan/image-to-video": {
+      "litellm_provider": "fal_ai",
+      "metadata": {
+        "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
+      },
+      "mode": "video_generation",
+      "output_cost_per_second": 0.2,
+      "output_cost_per_second_1080p": 0.2,
+      "output_cost_per_second_480p": 0.05,
+      "output_cost_per_second_720p": 0.1,
+      "source": "https://fal.ai/models/alibaba/happy-wan/image-to-video",
+      "supported_endpoints": [
+        "/v1/videos"
+      ],
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "video"
+      ]
+    },
+    "fal_ai/alibaba/happy-wan/text-to-video": {
+      "litellm_provider": "fal_ai",
+      "metadata": {
+        "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
+      },
+      "mode": "video_generation",
+      "output_cost_per_second": 0.2,
+      "output_cost_per_second_1080p": 0.2,
+      "output_cost_per_second_480p": 0.05,
+      "output_cost_per_second_720p": 0.1,
+      "source": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
       "supported_endpoints": [
         "/v1/videos"
       ],
@@ -83069,14 +83136,21 @@
       "output_cost_per_token": 3e-06,
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
       "supports_audio_input": false,
+      "supports_bedrock_converse_reasoning_effort_block": true,
       "supports_function_calling": true,
+      "supports_max_reasoning_effort": true,
+      "supports_minimal_reasoning_effort": false,
       "supports_native_structured_output": true,
+      "supports_none_reasoning_effort": false,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
       "supports_response_schema": true,
+      "supports_sampling_params": false,
+      "supports_stop_sequences": false,
       "supports_system_messages": true,
       "supports_tool_choice": true,
-      "supports_vision": false
+      "supports_vision": false,
+      "supports_xhigh_reasoning_effort": true
     },
     "global.amazon.nova-2-lite-v1:0": {
       "cache_creation_input_token_cost": 0.0,
@@ -83966,6 +84040,7 @@
       ],
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
+      "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
       "supports_tool_choice": true,
       "supports_reasoning": true,
       "supports_xhigh_reasoning_effort": true,
@@ -83997,6 +84072,7 @@
       ],
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
+      "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
       "supports_tool_choice": true,
       "supports_reasoning": true,
       "supports_xhigh_reasoning_effort": true,
@@ -114309,6 +114385,12 @@
       "mode": "image_generation",
       "input_cost_per_image": 0.05,
       "output_cost_per_image": 0.05,
+      "provider_specific_entry": {
+        "runwayml_image": {
+          "output_cost_per_image_720p": 0.05,
+          "output_cost_per_image_1080p": 0.08
+        }
+      },
       "source": "https://docs.dev.runwayml.com/guides/pricing/",
       "supported_modalities": [
         "text",
@@ -114318,7 +114400,7 @@
         "image"
       ],
       "metadata": {
-        "comment": "5 credits per 720p image or 8 credits per 1080p image @ $0.01 per credit. Using 5 credits ($0.05) as base cost"
+        "comment": "5 credits per 720p image or 8 credits per 1080p image @ $0.01 per credit. provider_specific_entry.runwayml_image carries the rate for each resolution, and the base field stays at the 720p rate that released versions, which read only that field, already bill"
       }
     },
     "runwayml/gen4_image_turbo": {
@@ -120022,6 +120104,7 @@
       ],
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
+      "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
       "supports_tool_choice": true,
       "supports_reasoning": true,
       "supports_xhigh_reasoning_effort": true,
@@ -120251,14 +120334,21 @@
       "output_cost_per_token": 3.3e-06,
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
       "supports_audio_input": false,
+      "supports_bedrock_converse_reasoning_effort_block": true,
       "supports_function_calling": true,
+      "supports_max_reasoning_effort": true,
+      "supports_minimal_reasoning_effort": false,
       "supports_native_structured_output": true,
+      "supports_none_reasoning_effort": false,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
       "supports_response_schema": true,
+      "supports_sampling_params": false,
+      "supports_stop_sequences": false,
       "supports_system_messages": true,
       "supports_tool_choice": true,
-      "supports_vision": false
+      "supports_vision": false,
+      "supports_xhigh_reasoning_effort": true
     },
     "us.amazon.nova-2-lite-v1:0": {
       "cache_creation_input_token_cost": 0.0,
@@ -121681,6 +121771,7 @@
       ],
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
+      "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
       "supports_tool_choice": true,
       "supports_reasoning": true,
       "supports_xhigh_reasoning_effort": true,
@@ -121712,6 +121803,7 @@
       ],
       "supports_function_calling": true,
       "supports_minimal_reasoning_effort": false,
+      "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
       "supports_tool_choice": true,
       "supports_reasoning": true,
       "supports_xhigh_reasoning_effort": true,
