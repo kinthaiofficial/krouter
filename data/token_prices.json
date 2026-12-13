@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:21:51Z",
-  "source_sha256": "ae1b20c0f6f22861ee7e70c33f6ddcd5e3d8bf2ad2548a639e08637ced93fe1a",
+  "generated_at": "2026-12-13T15:22:47Z",
+  "source_sha256": "2f9ea8b298344c6878e44f5c3c9bceaaaeb75762986e44d5957002015864be63",
   "models": {
     "1024-x-1024/50-steps/stability.stable-diffusion-xl-v1": {
       "litellm_provider": "bedrock",
@@ -100096,14 +100096,16 @@
       "input_cost_per_token": 1.5e-07,
       "litellm_provider": "mistral",
       "max_input_tokens": 8192,
-      "mode": "embedding"
+      "mode": "embedding",
+      "supports_embedding_dimensions": true
     },
     "mistral/codestral-embed-2505": {
       "cache_read_input_token_cost": 1.5e-08,
       "input_cost_per_token": 1.5e-07,
       "litellm_provider": "mistral",
       "max_input_tokens": 8192,
-      "mode": "embedding"
+      "mode": "embedding",
+      "supports_embedding_dimensions": true
     },
     "mistral/codestral-latest": {
       "cache_read_input_token_cost": 3e-08,
@@ -117940,6 +117942,22 @@
       "supports_reasoning": true,
       "supports_response_schema": true,
       "supports_tool_choice": true
+    },
+    "resetdata/deepseek/deepseek-v4.1-flash": {
+      "cache_read_input_token_cost": 2.905e-09,
+      "input_cost_per_token": 1.446e-07,
+      "litellm_provider": "resetdata",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "mode": "chat",
+      "output_cost_per_token": 5.784e-07,
+      "source": "https://docs.resetdata.ai/models/overview",
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
     },
     "resetdata/google/gemma-4-26b-a4b-it": {
       "input_cost_per_token": 6.054e-08,
