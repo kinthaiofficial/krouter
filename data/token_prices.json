@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:05:23Z",
-  "source_sha256": "7da4155d5c8d942de9ad0b21668b0b895c8347047bbac8c0cd35ac94dabe9ac7",
+  "generated_at": "2026-12-16T13:04:43Z",
+  "source_sha256": "2551c3da2a994582ff0b81acd65f9eaeed47e7c0f239a1e134a08af25d2c3633",
   "models": {
     "1024-x-1024/50-steps/stability.stable-diffusion-xl-v1": {
       "litellm_provider": "bedrock",
@@ -166,6 +166,7 @@
     },
     "abliteration/abliterated-model-large": {
       "cache_read_input_token_cost": 3e-07,
+      "deprecation_date": "2026-12-24",
       "input_cost_per_token": 3e-06,
       "litellm_provider": "abliteration",
       "max_input_tokens": 1000000,
@@ -173,6 +174,7 @@
       "mode": "chat",
       "output_cost_per_token": 5e-06,
       "source": "https://abliteration.ai/pricing",
+      "successor_model": "abliteration/abliterated-model-large-v2",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
       "supports_reasoning": true,
@@ -4640,6 +4642,57 @@
       "supports_web_search": true,
       "supports_xhigh_reasoning_effort": true
     },
+    "azure/apac/gpt-6.3-astra": {
+      "cache_creation_input_token_cost": 1.1e-05,
+      "cache_creation_input_token_cost_above_12hr": 2.2e-05,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 4.4e-05,
+      "cache_creation_input_token_cost_above_272k_tokens": 2.2e-05,
+      "cache_read_input_token_cost": 4.4e-07,
+      "cache_read_input_token_cost_above_272k_tokens": 8.8e-07,
+      "deprecation_date": "2027-12-11",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+      "input_cost_per_token": 8.8e-06,
+      "input_cost_per_token_above_272k_tokens": 1.76e-05,
+      "litellm_provider": "azure",
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 4.4e-05,
+      "output_cost_per_token_above_272k_tokens": 6.6e-05,
+      "search_context_cost_per_query": {
+        "search_context_size_high": 0.014,
+        "search_context_size_low": 0.014,
+        "search_context_size_medium": 0.014
+      },
+      "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_computer_use": true,
+      "supports_function_calling": true,
+      "supports_max_reasoning_effort": false,
+      "supports_minimal_reasoning_effort": false,
+      "supports_native_streaming": true,
+      "supports_none_reasoning_effort": false,
+      "supports_parallel_function_calling": true,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_system_messages": true,
+      "supports_tool_choice": true,
+      "supports_vision": true,
+      "supports_web_search": true,
+      "supports_xhigh_reasoning_effort": true
+    },
     "azure/chat-latest": {
       "cache_read_input_token_cost": 5e-07,
       "successor_model": "azure/gpt-6.2-sol",
@@ -6373,6 +6426,57 @@
       "supports_computer_use": true,
       "supports_function_calling": true,
       "supports_max_reasoning_effort": true,
+      "supports_minimal_reasoning_effort": false,
+      "supports_native_streaming": true,
+      "supports_none_reasoning_effort": false,
+      "supports_parallel_function_calling": true,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_system_messages": true,
+      "supports_tool_choice": true,
+      "supports_vision": true,
+      "supports_web_search": true,
+      "supports_xhigh_reasoning_effort": true
+    },
+    "azure/eu/gpt-6.3-astra": {
+      "cache_creation_input_token_cost": 1.1e-05,
+      "cache_creation_input_token_cost_above_12hr": 2.2e-05,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 4.4e-05,
+      "cache_creation_input_token_cost_above_272k_tokens": 2.2e-05,
+      "cache_read_input_token_cost": 4.4e-07,
+      "cache_read_input_token_cost_above_272k_tokens": 8.8e-07,
+      "deprecation_date": "2027-12-11",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+      "input_cost_per_token": 8.8e-06,
+      "input_cost_per_token_above_272k_tokens": 1.76e-05,
+      "litellm_provider": "azure",
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 4.4e-05,
+      "output_cost_per_token_above_272k_tokens": 6.6e-05,
+      "search_context_cost_per_query": {
+        "search_context_size_high": 0.014,
+        "search_context_size_low": 0.014,
+        "search_context_size_medium": 0.014
+      },
+      "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_computer_use": true,
+      "supports_function_calling": true,
+      "supports_max_reasoning_effort": false,
       "supports_minimal_reasoning_effort": false,
       "supports_native_streaming": true,
       "supports_none_reasoning_effort": false,
@@ -10209,8 +10313,59 @@
       "supports_web_search": true,
       "supports_xhigh_reasoning_effort": true
     },
+    "azure/gpt-6.3-astra": {
+      "cache_creation_input_token_cost": 1e-05,
+      "cache_creation_input_token_cost_above_12hr": 2e-05,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 4e-05,
+      "cache_creation_input_token_cost_above_272k_tokens": 2e-05,
+      "cache_read_input_token_cost": 4e-07,
+      "cache_read_input_token_cost_above_272k_tokens": 8e-07,
+      "deprecation_date": "2027-12-11",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+      "input_cost_per_token": 8e-06,
+      "input_cost_per_token_above_272k_tokens": 1.6e-05,
+      "litellm_provider": "azure",
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 4e-05,
+      "output_cost_per_token_above_272k_tokens": 6e-05,
+      "search_context_cost_per_query": {
+        "search_context_size_high": 0.014,
+        "search_context_size_low": 0.014,
+        "search_context_size_medium": 0.014
+      },
+      "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_computer_use": true,
+      "supports_function_calling": true,
+      "supports_max_reasoning_effort": false,
+      "supports_minimal_reasoning_effort": false,
+      "supports_native_streaming": true,
+      "supports_none_reasoning_effort": false,
+      "supports_parallel_function_calling": true,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_system_messages": true,
+      "supports_tool_choice": true,
+      "supports_vision": true,
+      "supports_web_search": true,
+      "supports_xhigh_reasoning_effort": true
+    },
     "azure/gpt-astra-latest": {
-      "alias_of": "azure/gpt-6.2-astra"
+      "alias_of": "azure/gpt-6.3-astra"
     },
     "azure/gpt-audio": {
       "successor_model": "azure/gpt-audio-1.5",
@@ -12044,7 +12199,7 @@
     },
     "azure/tts-1": {
       "successor_model": "azure/gpt-4o-mini-tts",
-      "deprecation_date": "2026-12-15",
+      "deprecation_date": "2027-01-20",
       "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
       "input_cost_per_character": 1.5e-05,
       "litellm_provider": "azure",
@@ -12053,7 +12208,7 @@
     },
     "azure/tts-1-hd": {
       "successor_model": "azure/gpt-4o-mini-tts",
-      "deprecation_date": "2026-12-15",
+      "deprecation_date": "2027-01-20",
       "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
       "input_cost_per_character": 3.3e-05,
       "litellm_provider": "azure",
@@ -14198,6 +14353,57 @@
       "supports_web_search": true,
       "supports_xhigh_reasoning_effort": true
     },
+    "azure/us/gpt-6.3-astra": {
+      "cache_creation_input_token_cost": 1.1e-05,
+      "cache_creation_input_token_cost_above_12hr": 2.2e-05,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 4.4e-05,
+      "cache_creation_input_token_cost_above_272k_tokens": 2.2e-05,
+      "cache_read_input_token_cost": 4.4e-07,
+      "cache_read_input_token_cost_above_272k_tokens": 8.8e-07,
+      "deprecation_date": "2027-12-11",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+      "input_cost_per_token": 8.8e-06,
+      "input_cost_per_token_above_272k_tokens": 1.76e-05,
+      "litellm_provider": "azure",
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 4.4e-05,
+      "output_cost_per_token_above_272k_tokens": 6.6e-05,
+      "search_context_cost_per_query": {
+        "search_context_size_high": 0.014,
+        "search_context_size_low": 0.014,
+        "search_context_size_medium": 0.014
+      },
+      "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ],
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_computer_use": true,
+      "supports_function_calling": true,
+      "supports_max_reasoning_effort": false,
+      "supports_minimal_reasoning_effort": false,
+      "supports_native_streaming": true,
+      "supports_none_reasoning_effort": false,
+      "supports_parallel_function_calling": true,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_system_messages": true,
+      "supports_tool_choice": true,
+      "supports_vision": true,
+      "supports_web_search": true,
+      "supports_xhigh_reasoning_effort": true
+    },
     "azure/us/gpt-chat-latest": {
       "cache_read_input_token_cost": 5.5e-07,
       "successor_model": "azure/us/gpt-6.2-sol",
@@ -15134,6 +15340,38 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "azure_ai/FW-Kimi-K3.1-Pro": {
+      "cache_read_input_token_cost": 2.5e-07,
+      "input_cost_per_token": 2.5e-06,
+      "litellm_provider": "azure_ai",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 1.25e-05,
+      "reasoning_effort_levels": [
+        "none",
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_function_calling": true,
+      "supports_pdf_input": false,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "azure_ai/FW-MiniMax-M2.5": {
       "successor_model": "azure_ai/FW-MiniMax-M3",
       "deprecation_date": "2027-07-01",
@@ -15263,7 +15501,8 @@
     "azure_ai/MAI-Code-1.1-Flash": {
       "cache_read_input_token_cost": 2e-08,
       "successor_model": "azure_ai/MAI-Cyber-1-Flash",
-      "deprecation_date": "2026-12-09",
+      "deprecation_date": "2027-02-09",
+      "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
       "input_cost_per_token": 2e-07,
       "litellm_provider": "azure_ai",
       "max_input_tokens": 256000,
@@ -19833,6 +20072,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -20903,6 +21144,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -21658,6 +21901,8 @@
       "input_cost_per_token_flex": 3.1e-07,
       "input_cost_per_token_priority": 1.085e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -21944,6 +22189,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -23541,6 +23788,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -24074,6 +24323,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -24698,6 +24949,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -25838,6 +26091,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -26642,6 +26897,8 @@
       "input_cost_per_token_flex": 4.65e-07,
       "input_cost_per_token_priority": 1.6275e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -27917,6 +28174,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -28364,6 +28623,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -29031,6 +29292,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -29270,6 +29533,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -31314,6 +31579,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 262144,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -32206,6 +32473,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -33038,6 +33307,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -33870,6 +34141,8 @@
       "input_cost_per_token_flex": 3.1e-07,
       "input_cost_per_token_priority": 1.085e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -34680,6 +34953,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -36245,6 +36520,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -38223,6 +38500,8 @@
       "input_cost_per_token_flex": 4.65e-07,
       "input_cost_per_token_priority": 1.6275e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -39135,6 +39414,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -40653,6 +40934,8 @@
       "input_cost_per_token_flex": 3.6e-07,
       "input_cost_per_token_priority": 1.26e-06,
       "litellm_provider": "bedrock_mantle",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -41391,6 +41674,8 @@
       "input_cost_per_token_priority": 4.62e-06,
       "litellm_provider": "bedrock_mantle",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -42139,6 +42424,8 @@
       "input_cost_per_token_priority": 4.62e-06,
       "litellm_provider": "bedrock_mantle",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -42248,6 +42535,8 @@
       "input_cost_per_token_priority": 3.85e-06,
       "litellm_provider": "bedrock_mantle",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -48402,6 +48691,32 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "databricks/databricks-deepseek-v4-1-flash-1214": {
+      "cache_creation_input_token_cost": 3e-07,
+      "cache_read_input_token_cost": 6e-09,
+      "input_cost_per_token": 3e-07,
+      "litellm_provider": "databricks",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "metadata": {
+        "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash (1214) yet, so the prices are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens) until the Databricks pricing page lists the model. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+      },
+      "mode": "chat",
+      "output_cost_per_token": 1.2e-06,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "text"
+      ],
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "databricks/databricks-deepseek-v4-flash-0731": {
       "cache_creation_input_token_cost": 1.4e-07,
       "cache_read_input_token_cost": 2.8e-08,
@@ -53674,14 +53989,17 @@
       "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
       "input_cost_per_token": 1.35e-06,
       "litellm_provider": "bedrock_converse",
+      "token_count_framing": 0,
       "max_input_tokens": 128000,
       "max_output_tokens": 8192,
       "mode": "chat",
       "output_cost_per_token": 5.4e-06,
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
       "supports_function_calling": false,
+      "supports_pdf_input": true,
       "supports_reasoning": true,
-      "supports_tool_choice": false
+      "supports_tool_choice": false,
+      "supports_vision": false
     },
     "deepseek.v3-v1:0": {
       "successor_model": "deepseek.v3.2",
@@ -69535,12 +69853,12 @@
     "fal_ai/kling/v4.5-preview/image-to-video": {
       "litellm_provider": "fal_ai",
       "metadata": {
-        "comment": "per second of generated video, the same rate at 1080p and at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
+        "comment": "per second of generated video by resolution, $0.197 at 1080p and $0.049 at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
       },
       "mode": "video_generation",
       "output_cost_per_second": 0.197,
       "output_cost_per_second_1080p": 0.197,
-      "output_cost_per_second_480p": 0.197,
+      "output_cost_per_second_480p": 0.049,
       "source": "https://fal.ai/models/kling/v4.5-preview/image-to-video",
       "supported_endpoints": [
         "/v1/videos"
@@ -69556,12 +69874,12 @@
     "fal_ai/kling/v4.5-preview/text-to-video": {
       "litellm_provider": "fal_ai",
       "metadata": {
-        "comment": "per second of generated video, the same rate at 1080p and at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
+        "comment": "per second of generated video by resolution, $0.197 at 1080p and $0.049 at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
       },
       "mode": "video_generation",
       "output_cost_per_second": 0.197,
       "output_cost_per_second_1080p": 0.197,
-      "output_cost_per_second_480p": 0.197,
+      "output_cost_per_second_480p": 0.049,
       "source": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
       "supported_endpoints": [
         "/v1/videos"
@@ -76895,6 +77213,23 @@
       "supports_tool_choice": true,
       "supports_vision": true
     },
+    "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": {
+      "cache_read_input_token_cost": 1.5e-09,
+      "input_cost_per_token": 7.5e-08,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 393216,
+      "mode": "chat",
+      "output_cost_per_token": 3e-07,
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supports_function_calling": true,
+      "supports_mid_conversation_system": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
       "cache_read_input_token_cost": 7.5e-09,
       "input_cost_per_token": 3.75e-07,
@@ -76923,6 +77258,22 @@
       "mode": "chat",
       "output_cost_per_token": 7.5e-07,
       "output_cost_per_token_priority": 9.375e-07,
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot": {
+      "cache_read_input_token_cost": 1.875e-09,
+      "input_cost_per_token": 9.375e-08,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 393216,
+      "mode": "chat",
+      "output_cost_per_token": 3.75e-07,
       "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
       "supports_function_calling": true,
       "supports_prompt_caching": true,
@@ -83213,6 +83564,39 @@
       "supports_web_search": false,
       "tpm": 1000000
     },
+    "gemini/gemini-decision-2": {
+      "input_cost_per_token": 1e-07,
+      "litellm_provider": "gemini",
+      "max_input_tokens": 262144,
+      "mode": "decisions",
+      "output_cost_per_token": 0.0,
+      "rpm": 4500,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "supported_endpoints": [
+        "/v1/decisions"
+      ],
+      "supported_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "supports_audio_input": true,
+      "supports_audio_output": false,
+      "supports_computer_use": false,
+      "supports_function_calling": false,
+      "supports_parallel_function_calling": false,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": false,
+      "supports_reasoning": false,
+      "supports_response_schema": false,
+      "supports_tool_choice": false,
+      "supports_url_context": false,
+      "supports_video_input": true,
+      "supports_vision": true,
+      "supports_web_search": false,
+      "tpm": 3000000
+    },
     "gemini/gemini-embedding-001": {
       "deprecation_date": "2028-05-14",
       "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
@@ -85397,8 +85781,8 @@
     },
     "github_copilot/kimi-k3": {
       "cache_read_input_token_cost": 3e-07,
-      "deprecation_date": "2026-12-14",
-      "deprecation_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "deprecation_date": "2026-12-18",
+      "deprecation_source": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "input_cost_per_token": 3e-06,
       "litellm_provider": "github_copilot",
       "max_input_tokens": 917504,
@@ -85411,6 +85795,26 @@
       ],
       "supports_function_calling": true,
       "supports_parallel_function_calling": true,
+      "supports_response_schema": true,
+      "supports_vision": true
+    },
+    "github_copilot/kimi-k3.1-pro": {
+      "cache_creation_input_token_cost": 2e-06,
+      "cache_creation_input_token_cost_above_1hr": 4e-06,
+      "cache_read_input_token_cost": 2e-07,
+      "input_cost_per_token": 2e-06,
+      "litellm_provider": "github_copilot",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 1e-05,
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ],
+      "supports_function_calling": true,
+      "supports_parallel_function_calling": true,
+      "supports_reasoning": true,
       "supports_response_schema": true,
       "supports_vision": true
     },
@@ -87126,6 +87530,8 @@
       "supports_bedrock_runtime_chat_completions_response_format": true,
       "litellm_provider": "bedrock_converse",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -95324,6 +95730,56 @@
       "supports_system_messages": true,
       "supports_vision": true
     },
+    "in.anthropic.claude-haiku-5-5": {
+      "bedrock_converse_supports_strict_tools": false,
+      "bedrock_output_config_effort_ceiling": "xhigh",
+      "cache_creation_input_token_cost": 1.375e-07,
+      "cache_creation_input_token_cost_above_100k_tokens": 6.875e-07,
+      "cache_creation_input_token_cost_above_1hr": 2.2e-07,
+      "cache_creation_input_token_cost_above_1hr_above_100k_tokens": 1.1e-06,
+      "cache_read_input_token_cost": 1.1e-08,
+      "cache_read_input_token_cost_above_100k_tokens": 5.5e-08,
+      "default_reasoning_effort": "medium",
+      "input_cost_per_token": 1.1e-07,
+      "input_cost_per_token_above_100k_tokens": 5.5e-07,
+      "litellm_provider": "bedrock_converse",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "mode": "chat",
+      "output_cost_per_token": 5.5e-07,
+      "output_cost_per_token_above_100k_tokens": 2.75e-06,
+      "prompt_cache_min_tokens": 512.0,
+      "search_context_cost_per_query": {
+        "search_context_size_high": 0.01,
+        "search_context_size_low": 0.01,
+        "search_context_size_medium": 0.01
+      },
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-south-1/index.json",
+      "supports_adaptive_thinking": true,
+      "supports_assistant_prefill": false,
+      "supports_bedrock_native_structured_output": true,
+      "supports_bedrock_native_structured_output_by_default": true,
+      "supports_computer_use": true,
+      "supports_forced_tool_use": true,
+      "supports_function_calling": true,
+      "supports_max_reasoning_effort": true,
+      "supports_mid_conversation_system": true,
+      "supports_native_structured_output": false,
+      "supports_output_config": true,
+      "supports_parallel_tool_use_config": true,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_sampling_params": false,
+      "supports_tool_choice": true,
+      "supports_tool_schema_defs": true,
+      "supports_tool_search": true,
+      "supports_vision": true,
+      "supports_xhigh_reasoning_effort": true,
+      "thinking_always_on": false,
+      "thinking_on_by_default": true
+    },
     "in.anthropic.claude-opus-5": {
       "bedrock_converse_supports_strict_tools": false,
       "cache_creation_input_token_cost": 6.875e-06,
@@ -102527,6 +102983,8 @@
       "input_cost_per_token_flex": 3e-07,
       "input_cost_per_token_priority": 1.05e-06,
       "litellm_provider": "bedrock_converse",
+      "token_count_framing": 22,
+      "token_count_tool_framing": 79,
       "max_input_tokens": 256000,
       "max_output_tokens": 16000,
       "mode": "chat",
@@ -117047,6 +117505,13 @@
       "supports_video_input": true,
       "supports_vision": true
     },
+    "replicate/google/gemini-transcribe-1": {
+      "input_cost_per_token": 1.25e-06,
+      "litellm_provider": "replicate",
+      "mode": "audio_transcription",
+      "output_cost_per_token": 7.5e-06,
+      "source": "https://replicate.com/google/gemini-transcribe-1"
+    },
     "replicate/google/nano-banana": {
       "litellm_provider": "replicate",
       "mode": "image_generation",
@@ -117335,6 +117800,14 @@
       "mode": "video_generation",
       "output_cost_per_second": 0.07,
       "source": "https://replicate.com/kwaivgi/kling-v2.5-turbo-pro"
+    },
+    "replicate/kwaivgi/kling-v4.5-preview": {
+      "litellm_provider": "replicate",
+      "mode": "video_generation",
+      "output_cost_per_second": 0.197,
+      "output_cost_per_second_1080p": 0.197,
+      "output_cost_per_second_480p": 0.049,
+      "source": "https://replicate.com/kwaivgi/kling-v4.5-preview"
     },
     "replicate/lightricks/audio-to-video": {
       "litellm_provider": "replicate",
@@ -117948,6 +118421,16 @@
       "mode": "video_generation",
       "output_cost_per_second": 0.04,
       "source": "https://replicate.com/pixverse/lipsync"
+    },
+    "replicate/pixverse/pixverse-v7": {
+      "litellm_provider": "replicate",
+      "mode": "video_generation",
+      "output_cost_per_second": 0.07112,
+      "output_cost_per_second_1080p": 0.14223,
+      "output_cost_per_second_2k": 0.26667,
+      "output_cost_per_second_480p": 0.03556,
+      "output_cost_per_second_720p": 0.07112,
+      "source": "https://replicate.com/pixverse/pixverse-v7"
     },
     "replicate/playht/play-dialog": {
       "litellm_provider": "replicate",
@@ -119267,6 +119750,24 @@
         "video"
       ]
     },
+    "runwayml/kling_4_5": {
+      "litellm_provider": "runwayml",
+      "metadata": {
+        "comment": "24.6 credits per second at 1080p (direct generation and draft enhancement), 6.6 at 480p (draft previews) @ $0.01 per credit = $0.246 and $0.066 per second. Rounding up to the next credit, the 74 and 20 credit minimums, and draft: true with a 1080p ratio billing at the 480p rate are not modeled"
+      },
+      "mode": "video_generation",
+      "output_cost_per_second": 0.246,
+      "output_cost_per_second_1080p": 0.246,
+      "output_cost_per_second_480p": 0.066,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/",
+      "supported_modalities": [
+        "text",
+        "image"
+      ],
+      "supported_output_modalities": [
+        "video"
+      ]
+    },
     "runwayml/kling_4_flash": {
       "litellm_provider": "runwayml",
       "metadata": {
@@ -119298,6 +119799,26 @@
       ],
       "supported_output_modalities": [
         "image"
+      ]
+    },
+    "runwayml/pixverse_v7": {
+      "litellm_provider": "runwayml",
+      "metadata": {
+        "comment": "3.552/7.104/14.208/26.64 credits per second of output at 480p/720p/1080p/2k @ $0.01 per credit = $0.03552, $0.07104, $0.14208 and $0.2664 per second; 720p is the default. Reference video seconds (including promptVideo on video to video) billed at the same per-second rate, rounding up to a whole credit and the 11/22/43/80 credit minimums at 3 s are not modeled"
+      },
+      "mode": "video_generation",
+      "output_cost_per_second": 0.07104,
+      "output_cost_per_second_1080p": 0.14208,
+      "output_cost_per_second_2k": 0.2664,
+      "output_cost_per_second_480p": 0.03552,
+      "source": "https://docs.dev.runwayml.com/guides/pricing/",
+      "supported_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "supported_output_modalities": [
+        "video"
       ]
     },
     "runwayml/seedance-latest": {
@@ -125555,6 +126076,8 @@
       "supports_bedrock_runtime_chat_completions_response_format": true,
       "litellm_provider": "bedrock_converse",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -126729,14 +127252,17 @@
       "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
       "input_cost_per_token": 1.35e-06,
       "litellm_provider": "bedrock_converse",
+      "token_count_framing": 0,
       "max_input_tokens": 128000,
       "max_output_tokens": 8192,
       "mode": "chat",
       "output_cost_per_token": 5.4e-06,
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
       "supports_function_calling": false,
+      "supports_pdf_input": true,
       "supports_reasoning": true,
-      "supports_tool_choice": false
+      "supports_tool_choice": false,
+      "supports_vision": false
     },
     "us.deepseek.v3.2": {
       "input_cost_per_token": 6.2e-07,
@@ -127916,6 +128442,8 @@
       "supports_bedrock_runtime_chat_completions_response_format": true,
       "litellm_provider": "bedrock_converse",
       "token_count_tool_template": "grok-4.3",
+      "token_count_framing": 24,
+      "token_count_tool_framing": 72,
       "max_input_tokens": 500000,
       "max_output_tokens": 500000,
       "mode": "chat",
@@ -132624,6 +133152,40 @@
       "supports_xhigh_reasoning_effort": true,
       "web_search_billing_unit": "per_query"
     },
+    "vertex_ai/gemini-decision-2": {
+      "input_cost_per_token": 1e-07,
+      "input_cost_per_token_priority": 1.8e-07,
+      "litellm_provider": "vertex_ai",
+      "max_input_tokens": 262144,
+      "mode": "decisions",
+      "output_cost_per_token": 0.0,
+      "regional_endpoint_uplift_multiplier": 1.1,
+      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "supported_endpoints": [
+        "/v1/decisions"
+      ],
+      "supported_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "supports_audio_input": true,
+      "supports_audio_output": false,
+      "supports_computer_use": false,
+      "supports_function_calling": false,
+      "supports_parallel_function_calling": false,
+      "supports_pdf_input": true,
+      "supports_prompt_caching": false,
+      "supports_reasoning": false,
+      "supports_response_schema": false,
+      "supports_system_messages": false,
+      "supports_tool_choice": false,
+      "supports_url_context": false,
+      "supports_video_input": true,
+      "supports_vision": true,
+      "supports_web_search": false
+    },
     "vertex_ai/gemini-embedding-2": {
       "input_cost_per_audio_token": 6.5e-06,
       "input_cost_per_audio_token_batches": 3.25e-06,
@@ -135772,7 +136334,7 @@
       "input_cost_per_token": 5e-07,
       "output_cost_per_token": 2.15e-06,
       "cache_read_input_token_cost": 1e-07,
-      "deprecation_date": "2027-01-11",
+      "deprecation_date": "2026-12-21",
       "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
       "supports_prompt_caching": true,
       "litellm_provider": "wandb",
@@ -138756,6 +139318,56 @@
       "supported_endpoints": [
         "/v1/audio/transcriptions"
       ]
+    },
+    "zoom_ai/voice-agent": {
+      "input_cost_per_second": 0.000416666666667,
+      "litellm_provider": "zoom_ai",
+      "metadata": {
+        "calculation": "$0.025/60 seconds = $0.00041667 per second of session time",
+        "original_pricing_per_minute": 0.025,
+        "pricing_tier": "Voice Agent Standard"
+      },
+      "mode": "realtime",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/realtime"
+      ],
+      "supported_modalities": [
+        "text",
+        "audio"
+      ],
+      "supported_output_modalities": [
+        "text",
+        "audio"
+      ],
+      "supports_audio_input": true,
+      "supports_audio_output": true,
+      "supports_function_calling": true
+    },
+    "zoom_ai/voice-agent-byol": {
+      "input_cost_per_second": 0.0003,
+      "litellm_provider": "zoom_ai",
+      "metadata": {
+        "calculation": "$0.018/60 seconds = $0.00030000 per second of session time",
+        "original_pricing_per_minute": 0.018,
+        "pricing_tier": "Voice Agent Bring your own LLM"
+      },
+      "mode": "realtime",
+      "source": "https://www.zoom.ai/pricing",
+      "supported_endpoints": [
+        "/v1/realtime"
+      ],
+      "supported_modalities": [
+        "text",
+        "audio"
+      ],
+      "supported_output_modalities": [
+        "text",
+        "audio"
+      ],
+      "supports_audio_input": true,
+      "supports_audio_output": true,
+      "supports_function_calling": true
     },
     "zoom_ai/whisper": {
       "input_cost_per_second": 9.667e-05,
