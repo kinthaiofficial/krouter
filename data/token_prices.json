@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T07:29:58Z",
+  "generated_at": "2026-12-21T08:17:51Z",
   "source_sha256": "5c57274b8b388e6c5e94a22fd1b608b52363c5faebf915a6a7c05f09ce057d56",
   "models": {
     "1024-x-1024/50-steps/stability.stable-diffusion-xl-v1": {
