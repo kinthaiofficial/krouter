@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:00:05Z",
-  "source_sha256": "9ad832f77e94c63de6b776f927f04277b23ea3cb7873d8d0f954b9defd2432af",
+  "generated_at": "2026-12-30T08:54:46Z",
+  "source_sha256": "9e5407c8a415fd941aa1febaf8e4b25d6d68482aac474e960b0e2a672fa5003a",
   "models": {
     "1024-x-1024/50-steps/stability.stable-diffusion-xl-v1": {
       "litellm_provider": "bedrock",
@@ -86523,6 +86523,18 @@
       "litellm_provider": "fireworks_ai",
       "mode": "chat"
     },
+    "fireworks_ai/accounts/fireworks/models/drex": {
+      "cache_read_input_token_cost": 7e-09,
+      "input_cost_per_token": 3.5e-08,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 262144,
+      "mode": "decisions",
+      "output_cost_per_token": 0.0,
+      "source": "https://fireworks.ai/models/fireworks/drex",
+      "supported_endpoints": [
+        "/v1/systemone"
+      ]
+    },
     "fireworks_ai/accounts/fireworks/models/ember-1": {
       "cache_read_input_token_cost": 3e-07,
       "cache_read_input_token_cost_priority": 3.75e-07,
@@ -89856,6 +89868,20 @@
       "max_input_tokens": 1048576,
       "mode": "chat",
       "output_cost_per_token": 2.125e-06,
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supports_function_calling": true,
+      "supports_mid_conversation_system": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast": {
+      "cache_read_input_token_cost": 3.75e-07,
+      "input_cost_per_token": 3.125e-06,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 1.0625e-05,
       "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
       "supports_function_calling": true,
       "supports_mid_conversation_system": true,
@@ -103713,6 +103739,37 @@
       "mode": "chat",
       "output_cost_per_token": 2.5e-07,
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts"
+    },
+    "gnani/evon-v3.5": {
+      "cache_read_input_token_cost": 4.301578e-08,
+      "comment": "Free and pay-as-you-go limits (https://docs.gnani.ai/api/LLM/limits): 64K combined context, 62K input and 16K output. Prices per million tokens are INR 14 input, INR 4 cached input and INR 55 output (https://app.gnani.ai/voice/pricing), converted using the ECB rates on 2026-12-02 (EUR 1 = INR 100.9490 = USD 1.0856).",
+      "input_cost_per_token": 1.5055523e-07,
+      "litellm_provider": "gnani",
+      "max_input_tokens": 63488,
+      "max_output_tokens": 16384,
+      "mode": "chat",
+      "output_cost_per_token": 5.9146698e-07,
+      "reasoning_effort_levels": [
+        "none",
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "source": "https://docs.gnani.ai/api/LLM/chat-completions",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "supports_function_calling": true,
+      "supports_parallel_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_system_messages": true,
+      "supports_tool_choice": true,
+      "supports_web_search": true
     },
     "gnani/prisma-v2.5": {
       "litellm_provider": "gnani",
@@ -125526,6 +125583,30 @@
         "max"
       ]
     },
+    "oathbreaker/oathbreaker-hy4.1-flash": {
+      "cache_read_input_token_cost": 2e-08,
+      "input_cost_per_token": 1.6e-07,
+      "litellm_provider": "oathbreaker",
+      "max_input_tokens": 356882,
+      "max_output_tokens": 32768,
+      "mode": "chat",
+      "output_cost_per_token": 4.8e-07,
+      "source": "https://oathbreaker.ai/models/hy4-1-flash-abliterated",
+      "supports_adaptive_thinking": true,
+      "supports_function_calling": true,
+      "supports_legacy_thinking": true,
+      "supports_output_config": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": false,
+      "reasoning_effort_levels": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
     "oathbreaker/oathbreaker-kimi-k3.1-pro": {
       "cache_read_input_token_cost": 4.5e-07,
       "input_cost_per_token": 4.5e-06,
@@ -141266,6 +141347,12 @@
       "output_cost_per_image": 0.1,
       "source": "https://replicate.com/ideogram-ai/ideogram-v4-quality"
     },
+    "replicate/ideogram-ai/ideogram-v4-turbo": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.03,
+      "source": "https://replicate.com/ideogram-ai/ideogram-v4-turbo"
+    },
     "replicate/ideogram-ai/layerize": {
       "litellm_provider": "replicate",
       "mode": "image_generation",
@@ -142251,6 +142338,12 @@
       "output_cost_per_image": 0.3,
       "source": "https://replicate.com/recraft-ai/recraft-v4-pro-svg"
     },
+    "replicate/recraft-ai/recraft-v4-styles": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.035,
+      "source": "https://replicate.com/recraft-ai/recraft-v4-styles"
+    },
     "replicate/recraft-ai/recraft-v4-styles-pro": {
       "litellm_provider": "replicate",
       "mode": "image_generation",
@@ -142262,6 +142355,12 @@
       "mode": "image_generation",
       "output_cost_per_image": 0.12,
       "source": "https://replicate.com/recraft-ai/recraft-v4-styles-pro-svg"
+    },
+    "replicate/recraft-ai/recraft-v4-styles-svg": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.05,
+      "source": "https://replicate.com/recraft-ai/recraft-v4-styles-svg"
     },
     "replicate/recraft-ai/recraft-v4-svg": {
       "litellm_provider": "replicate",
